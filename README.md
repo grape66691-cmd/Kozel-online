@@ -9,14 +9,16 @@
 1. Войди в Render и нажми **New → Web Service**.
 2. Выбери **Public Git Repository** и вставь:
    `https://github.com/grape66691-cmd/Kozel-online`
-3. Name: `kozel-online`.
+3. Name: уникальный, например `kozel-online-grape66691`
+   (имя `kozel-online` уже занято другим приложением на Render).
 4. Runtime должен определиться как **Docker** (есть `Dockerfile`).
 5. Instance Type: **Free**.
 6. Deploy Web Service.
 
-После сборки Render выдаст адрес вида
-`https://kozel-online.onrender.com`. Открой его в браузере: должен прийти
-JSON `{"ok":true,...}`.
+После сборки Render выдаст свой адрес вида
+`https://kozel-online-grape66691.onrender.com` — точный адрес смотри
+в блоке **Service Address** на странице сервиса.
+Открой его в браузере: должен прийти JSON `{"ok":true,...}`.
 
 Free-сервис засыпает после 15 минут без запросов и просыпается примерно
 за минуту.

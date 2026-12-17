@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: kozel-online
+    name: kozel-online-grape66691
     runtime: docker
     plan: free
     region: frankfurt
